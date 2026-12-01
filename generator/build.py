@@ -101,7 +101,7 @@ def footer():
       <p>The building is available to rent year round.</p>
     </div>
   </div>
-  <p class="wrap foot-copy">© <span data-year></span> {esc(D.NAME_FORMAL)}. This page is a design preview by RGWebD — not the organization’s live site.</p>
+  <p class="wrap foot-copy">© <span data-year></span> {esc(D.NAME_FORMAL)} This page is a design preview by RGWebD — not the organization’s live site.</p>
 </footer>
 <div class="mbar" id="mbar">
   <a class="btn solid" href="tel:{D.PHONE_TEL}">Call</a>
